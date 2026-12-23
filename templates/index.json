@@ -16,7 +16,7 @@
           "type": "slide",
           "settings": {
             "image_overlay_opacity": 0,
-            "heading": "Image slide local changes",
+            "heading": "Image slide local changes from git",
             "heading_size": "h1",
             "subheading": "",
             "button_label": "Button label",
@@ -30,9 +30,7 @@
           }
         }
       },
-      "block_order": [
-        "slide-0"
-      ],
+      "block_order": ["slide-0"],
       "settings": {
         "layout": "full_bleed",
         "slide_height": "small",
@@ -135,10 +133,5 @@
       }
     }
   },
-  "order": [
-    "hero-slideshow",
-    "all-products",
-    "collection-list",
-    "image-banner"
-  ]
+  "order": ["hero-slideshow", "all-products", "collection-list", "image-banner"]
 }
